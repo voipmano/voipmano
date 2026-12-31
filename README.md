@@ -64,13 +64,14 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 Funciona como um jogo de caçador e presa. Quem está num local entra no ar, os outros vão à caça e, quando os dois logs batem certo, ganha-se o cartão desse local. É grátis para operadores de qualquer país.
 
-**Estado:** em preparação, versão 0.7.0, ainda não está online. O que se segue já funciona na versão de testes.
+**Estado:** em preparação, versão 0.8.0, ainda não está online. O que se segue já funciona na versão de testes.
 
 ### O que já faz
 
 - **Mapa ao vivo:** quem está no ar, em que local, frequência e modo, e o que ainda te falta trabalhar.
 - **Ativar um local:** escolhes o local, a frequência e o modo, e apareces no mapa até terminares.
 - **Spots só de Portugal:** WWFF, SOTA, POTA e clusters, com quem estiver num dos locais do site, português ou estrangeiro. Também podes indicar quem ouviste.
+- **Spots que perdem cor:** cada etiqueta diz há quantos minutos a estação foi ouvida, vai esbatendo e sai do mapa ao fim de 60 minutos.
 - **No ar, agenda e avisos:** quem está agora em locais que dão diploma, as ativações marcadas e um aviso quando aparece um local que te falta.
 - **Cartões e diplomas:** um cartão com imagem por cada local, e diplomas também por banda e modo. Saem em PDF, com o teu indicativo, as datas e um código que se pode confirmar.
 - **Diplomas das associações:** o teu progresso em diplomas portugueses que já existem, como estações ferroviárias, centros escutistas, Aldeias do Xisto e prefixos. Quem os atribui continua a ser a associação.
@@ -158,13 +159,14 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 It works like a game of hunter and prey. Someone at a place goes on air, everyone else goes hunting and, once both logs match, you earn that place's card. It is free for operators from any country.
 
-**Status:** in preparation, version 0.7.0, not online yet. Everything below already works in the test version.
+**Status:** in preparation, version 0.8.0, not online yet. Everything below already works in the test version.
 
 ### What it already does
 
 - **Live map:** who is on air, where, on which frequency and mode, and what you still need to work.
 - **Activating a place:** choose the place, frequency and mode, and you stay on the map until you finish.
 - **Spots for Portugal only:** WWFF, SOTA, POTA and clusters, showing Portuguese and foreign stations at one of the site's places. You can also report who you heard.
+- **Spots that fade:** each label says how many minutes ago the station was heard, fades with time and leaves the map after 60 minutes.
 - **On air, schedule and alerts:** who is now at a place that earns awards, planned activations, and an alert when a place you need comes up.
 - **Cards and awards:** a card with a picture for each place, plus awards by band and mode. They come as PDF, with your callsign, the dates and a code anyone can check.
 - **Awards from the clubs:** your progress in Portuguese awards that already exist, such as railway stations, scout centres, schist villages and prefixes. The clubs still issue them.
