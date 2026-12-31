@@ -60,17 +60,21 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 ## Portugal no Ar
 
-**O mapa, os diplomas e o logbook dos radioamadores em Portugal.** São 4741 locais no continente, na Madeira e nos Açores: castelos, muralhas e fortes, faróis, serras, parques, canhões, ilhas, concelhos e freguesias.
+**O mapa, os diplomas e o logbook dos radioamadores em Portugal.** São 5415 locais no continente, na Madeira e nos Açores: castelos, muralhas e fortes, faróis, serras, parques, canhões, ilhas, estações de comboio, Aldeias do Xisto, centros escutistas, concelhos e freguesias.
 
 Funciona como um jogo de caçador e presa. Quem está num local entra no ar, os outros vão à caça e, quando os dois logs batem certo, ganha-se o cartão desse local. É grátis para operadores de qualquer país.
 
-**Estado:** em preparação, ainda não está online. O que se segue já funciona na versão de testes.
+**Estado:** em preparação, versão 0.7.0, ainda não está online. O que se segue já funciona na versão de testes.
 
 ### O que já faz
 
 - **Mapa ao vivo:** quem está no ar, em que local, frequência e modo, e o que ainda te falta trabalhar.
 - **Ativar um local:** escolhes o local, a frequência e o modo, e apareces no mapa até terminares.
-- **Cartões e diplomas:** um cartão com fotografia por cada local, e diplomas também por banda e modo.
+- **Spots só de Portugal:** WWFF, SOTA, POTA e clusters, com quem estiver num dos locais do site, português ou estrangeiro. Também podes indicar quem ouviste.
+- **No ar, agenda e avisos:** quem está agora em locais que dão diploma, as ativações marcadas e um aviso quando aparece um local que te falta.
+- **Cartões e diplomas:** um cartão com imagem por cada local, e diplomas também por banda e modo. Saem em PDF, com o teu indicativo, as datas e um código que se pode confirmar.
+- **Diplomas das associações:** o teu progresso em diplomas portugueses que já existem, como estações ferroviárias, centros escutistas, Aldeias do Xisto e prefixos. Quem os atribui continua a ser a associação.
+- **Concursos criados por ti:** associações e operadores, portugueses ou de visita, criam a sua prova, com regras e diplomas próprios. A classificação é automática.
 - **Logbook aberto:** contactos à mão ou por ficheiro ADIF, ADX, CSV ou Cabrillo, de qualquer programa de log.
 - **Log enviado em casa:** os contactos ligam-se ao local pela hora a que lá estiveste.
 - **Confirmação dos dois lados:** um contacto só conta quando os dois logs coincidem.
@@ -79,8 +83,9 @@ Funciona como um jogo de caçador e presa. Quem está num local entra no ar, os 
 
 ### Em que se está a trabalhar
 
-- **Concursos e atividades criados por ti:** associações e operadores, portugueses ou de visita, vão poder criar a sua atividade, definir os critérios e desenhar os diplomas, do primeiro lugar à participação
-- **Mais spots, só de Portugal:** juntar à WWFF e ao cluster outras fontes, como o SOTA
+- **Mais locais e diplomas:** marcos geodésicos, Serras de Portugal e as posições que ainda faltam no mapa
+- **Clubes e indicativos especiais:** vários operadores com o mesmo log
+- **Diplomas para quem ativa:** e não só para quem está à caça
 - **Envio direto a partir dos programas de log:** a ligação está feita e falta testá-la com programas reais, como o Log4OM
 - **Fotografias** dos locais que ainda não têm
 
@@ -94,7 +99,9 @@ Funciona como um jogo de caçador e presa. Quem está num local entra no ar, os 
 | | |
 |---|---|
 | ![Mapa](imagens/portugalnoar-mapa.jpg) **Mapa** | ![Diplomas](imagens/portugalnoar-diplomas.jpg) **Diplomas** |
-| ![Logbook](imagens/portugalnoar-logbook.jpg) **Logbook** | ![Perfil](imagens/portugalnoar-perfil.jpg) **Perfil** |
+| ![Estações de comboio](imagens/portugalnoar-estacoes.jpg) **Estações de comboio** | ![No ar](imagens/portugalnoar-noar.jpg) **No ar e agenda** |
+| ![Concursos](imagens/portugalnoar-concursos.jpg) **Concursos** | ![Logbook](imagens/portugalnoar-logbook.jpg) **Logbook** |
+| ![Perfil](imagens/portugalnoar-perfil.jpg) **Perfil** | |
 
 ---
 
@@ -147,17 +154,21 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 ## Portugal no Ar (Portugal on the Air)
 
-**The map, awards and logbook for amateur radio in Portugal.** It covers 4,741 places across the mainland, Madeira and the Azores: castles, walls and forts, lighthouses, mountains, parks, cannons, islands, municipalities and parishes.
+**The map, awards and logbook for amateur radio in Portugal.** It covers 5,415 places across the mainland, Madeira and the Azores: castles, walls and forts, lighthouses, mountains, parks, cannons, islands, railway stations, schist villages, scout centres, municipalities and parishes.
 
 It works like a game of hunter and prey. Someone at a place goes on air, everyone else goes hunting and, once both logs match, you earn that place's card. It is free for operators from any country.
 
-**Status:** in preparation, not online yet. Everything below already works in the test version.
+**Status:** in preparation, version 0.7.0, not online yet. Everything below already works in the test version.
 
 ### What it already does
 
 - **Live map:** who is on air, where, on which frequency and mode, and what you still need to work.
 - **Activating a place:** choose the place, frequency and mode, and you stay on the map until you finish.
-- **Cards and awards:** a card with a photo for each place, plus awards by band and mode.
+- **Spots for Portugal only:** WWFF, SOTA, POTA and clusters, showing Portuguese and foreign stations at one of the site's places. You can also report who you heard.
+- **On air, schedule and alerts:** who is now at a place that earns awards, planned activations, and an alert when a place you need comes up.
+- **Cards and awards:** a card with a picture for each place, plus awards by band and mode. They come as PDF, with your callsign, the dates and a code anyone can check.
+- **Awards from the clubs:** your progress in Portuguese awards that already exist, such as railway stations, scout centres, schist villages and prefixes. The clubs still issue them.
+- **Contests created by you:** clubs and operators, from Portugal or visiting, create their own contest, with their own rules and awards. The ranking is automatic.
 - **Open logbook:** enter contacts by hand or import ADIF, ADX, CSV or Cabrillo files from any logging program.
 - **Upload your log at home:** contacts are linked to the place by the time you were there.
 - **Confirmed by both sides:** a contact only counts when both logs match.
@@ -166,8 +177,9 @@ It works like a game of hunter and prey. Someone at a place goes on air, everyon
 
 ### What is being worked on
 
-- **Contests and activities created by you:** clubs and operators, from Portugal or visiting, will be able to create their own activity, set the rules and design the awards, from first place to participation
-- **More spots, for Portugal only:** adding other sources, such as SOTA, to WWFF and the DX cluster
+- **More places and awards:** geodesic marks, the Serras de Portugal award and the map positions still missing
+- **Clubs and special callsigns:** several operators sharing one log
+- **Awards for activators:** not just for hunters
 - **Direct upload from logging programs:** the link is built and still has to be tested with real programs, such as Log4OM
 - **Photos** of the places that don't have one yet
 
@@ -181,7 +193,9 @@ It works like a game of hunter and prey. Someone at a place goes on air, everyon
 | | |
 |---|---|
 | ![Map](imagens/portugalnoar-mapa.jpg) **Map** | ![Awards](imagens/portugalnoar-diplomas.jpg) **Awards** |
-| ![Logbook](imagens/portugalnoar-logbook.jpg) **Logbook** | ![Profile](imagens/portugalnoar-perfil.jpg) **Profile** |
+| ![Railway stations](imagens/portugalnoar-estacoes.jpg) **Railway stations** | ![On air](imagens/portugalnoar-noar.jpg) **On air and schedule** |
+| ![Contests](imagens/portugalnoar-concursos.jpg) **Contests** | ![Logbook](imagens/portugalnoar-logbook.jpg) **Logbook** |
+| ![Profile](imagens/portugalnoar-perfil.jpg) **Profile** | |
 
 ---
 
@@ -191,4 +205,4 @@ It works like a game of hunter and prey. Someone at a place goes on air, everyon
 
 73, CT7AOS
 
-<sub>As imagens usam dados de exemplo. / Screenshots use sample data. Foto / Photo: [Castelo de Bragança](https://commons.wikimedia.org/wiki/File:Castelo_de_Bragança.jpg), José Antonio Gil Martínez, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).</sub>
+<sub>As imagens usam dados de exemplo. / Screenshots use sample data. Foto / Photo: [Castelo de Bragança](https://commons.wikimedia.org/wiki/File:Castelo_de_Bragança.jpg), José Antonio Gil Martínez, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Estações / Stations: © [OpenStreetMap](https://www.openstreetmap.org/copyright).</sub>
