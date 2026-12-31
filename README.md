@@ -1,4 +1,4 @@
-<p align="center"><img src="imagens/banner.png" alt="CT7AOS, Mano Santos" width="100%"></p>
+<p align="center"><img src="imagens/banner-ct7aos.png" alt="CT7AOS, Mano Santos" width="100%"></p>
 
 > [!IMPORTANT]
 > ## 📻 Queres testar o HamDecoder? · Want to test HamDecoder?
