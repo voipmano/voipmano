@@ -23,7 +23,8 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 ### O que já faz
 
-- **Controla o rádio:** VFO, modos, filtros, medidores, memórias e rotor. Feito para Kenwood, Icom, Yaesu, Elecraft, QRP Labs e FlexRadio, embora nem todos os modelos tenham sido testados num rádio real.
+- **Controla o rádio:** VFO, modos, filtros, medidores e memórias. Feito para Kenwood, Icom, Yaesu, Elecraft, QRP Labs e FlexRadio, embora nem todos os modelos tenham sido testados num rádio real.
+- **Controla o rotor:** mapa azimutal e apontar ao DX, com os protocolos GS-232, SPID, DCU-1, Prosistel e rotctld. Ainda por testar em rotores reais.
 - **CW:** descodifica, mostra as várias estações da banda ao mesmo tempo e emite com macros.
 - **Fonia:** espectro e cascata, filtro que se ajusta com o rato, mensagens de voz e redução de ruído.
 - **Digitais:** FT8, FT4, RTTY, SSTV e WSPR, sem precisar de outros programas.
@@ -38,6 +39,7 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 - Confirmar RTTY, SSTV e WSPR em rádios reais, com sinais verdadeiros
 - Melhorar o descodificador de CW com sinais fracos, desvanecimento e pileups
 - Testar mais modelos de rádio, com a ajuda de quem os tem
+- Testar o controlo de rotores: **procuro quem tenha rotor e queira experimentar**
 - Completar as versões em inglês e espanhol
 
 ### Próximos passos
@@ -46,7 +48,6 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 - Enviar os contactos diretamente para o Portugal no Ar
 - Afinar o FT4 com gravações reais
 - Juntar mais modos digitais, como JS8, PSK31 e MSK144
-- Interface própria para controlar rotores
 
 | | |
 |---|---|
@@ -109,7 +110,8 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 ### What it already does
 
-- **Radio control:** VFO, modes, filters, meters, memories and rotator. Made for Kenwood, Icom, Yaesu, Elecraft, QRP Labs and FlexRadio, although not every model has been tested on a real radio.
+- **Radio control:** VFO, modes, filters, meters and memories. Made for Kenwood, Icom, Yaesu, Elecraft, QRP Labs and FlexRadio, although not every model has been tested on a real radio.
+- **Rotator control:** azimuthal map and point to the DX, with the GS-232, SPID, DCU-1, Prosistel and rotctld protocols. Not yet tested on real rotators.
 - **CW:** decodes, shows several stations on the band at once, and sends with macros.
 - **Phone:** spectrum and waterfall, a filter you adjust with the mouse, voice messages and noise reduction.
 - **Digital:** FT8, FT4, RTTY, SSTV and WSPR, with no other programs needed.
@@ -124,6 +126,7 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 - Confirming RTTY, SSTV and WSPR on real radios, with real signals
 - Improving the CW decoder with weak signals, fading and pileups
 - Testing more radio models, with help from people who own them
+- Testing rotator control: **I'm looking for people with a rotator who want to try it**
 - Completing the English and Spanish versions
 
 ### Next steps
@@ -132,7 +135,6 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 - Sending contacts straight to Portugal no Ar
 - Fine-tuning FT4 with real recordings
 - Adding more digital modes, such as JS8, PSK31 and MSK144
-- A dedicated interface to control rotators
 
 | | |
 |---|---|
