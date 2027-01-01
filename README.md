@@ -19,7 +19,7 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 **O rádio todo num só programa para Windows, sem instalação.** Em vez de um programa para o log, outro para o FT8 e outro para o cluster, está tudo na mesma janela.
 
-**Estado:** em testes, versão 3.48.
+**Estado:** em testes, versão 3.49.
 
 ### O que já faz
 
@@ -32,7 +32,7 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 - **Cluster e propagação:** spots DX, POTA, SOTA e WWFF no mapa, estado do Sol, bandas abertas e quem te ouve. Para a estação com quem estás a falar, a probabilidade de cada banda estar aberta e a melhor hora, acertada com as ionossondas ao vivo e com o que se ouve agora perto de ti.
 - **Concursos:** calendário sempre atualizado, número de série, duplicados, multiplicadores e Cabrillo.
 - **QSL e diplomas:** desenha o cartão, envia por email ou prepara para o bureau, e acompanha os diplomas.
-- **Usar a estação de fora:** pelo telemóvel, só pela rede de casa ou pela VPN: ver e mudar o rádio, ouvir, emitir e ligar ou desligar o rádio (opções desligadas de origem, com PIN).
+- **Usar a estação de fora:** pelo telemóvel, com qualquer VPN e sem abrir portas no router: ver e mudar o rádio, ouvir, emitir e ligar ou desligar o rádio (opções desligadas de origem, com PIN).
 - **Línguas:** português, inglês, espanhol, francês, alemão e italiano.
 - **Quem manda é o operador:** o programa não emite nem muda de frequência sem ordem tua, e Esc para tudo.
 
@@ -119,7 +119,7 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 **Your whole station in one Windows program, with no installation.** Instead of one program for the log, another for FT8 and another for the cluster, everything is in the same window.
 
-**Status:** in testing, version 3.48.
+**Status:** in testing, version 3.49.
 
 ### What it already does
 
@@ -132,7 +132,7 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 - **Cluster and propagation:** DX, POTA, SOTA and WWFF spots on the map, solar conditions, open bands and who hears you. For the station you are working, the chance that each band is open and the best time, corrected with live ionosondes and with what is being heard near you right now.
 - **Contests:** an always up-to-date calendar, serial numbers, dupes, multipliers and Cabrillo.
 - **QSL and awards:** design your card, send it by email or prepare it for the bureau, and track your awards.
-- **Use the station from away:** from a phone, only over the home network or the VPN: see and change the radio, listen, transmit and switch the radio on or off (options off by default, with a PIN).
+- **Use the station from away:** from a phone, with any VPN and without opening ports on the router: see and change the radio, listen, transmit and switch the radio on or off (options off by default, with a PIN).
 - **Languages:** Portuguese, English, Spanish, French, German and Italian.
 - **The operator is in charge:** the program never transmits or changes frequency unless you tell it to, and Esc stops everything.
 
