@@ -19,31 +19,32 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 **O rádio todo num só programa para Windows, sem instalação.** Em vez de um programa para o log, outro para o FT8 e outro para o cluster, está tudo na mesma janela.
 
-**Estado:** em testes, versão 3.47.
+**Estado:** em testes, versão 3.48.
 
 ### O que já faz
 
 - **Controla o rádio:** VFO, modos, filtros, medidores e memórias. Feito para Kenwood, Icom, Yaesu, Elecraft, QRP Labs e FlexRadio, embora nem todos os modelos tenham sido testados num rádio real.
 - **Controla o rotor:** mapa azimutal e apontar ao DX, com os protocolos GS-232, SPID, DCU-1, Prosistel e rotctld. Ainda por testar em rotores reais.
-- **CW:** descodifica, mostra as várias estações da banda ao mesmo tempo e emite com macros.
+- **CW:** descodifica, mostra as várias estações da banda ao mesmo tempo e emite com macros. Lê melhor com desvanecimento e manipulação irregular.
 - **Fonia:** espectro e cascata, filtro que se ajusta com o rato, mensagens de voz e redução de ruído. Cores e sensibilidade do espectro à mão em todos os modos.
-- **Digitais:** FT8, FT4, RTTY, SSTV e WSPR, sem precisar de outros programas. O FT8 e o FT4 também fazem QSOs com indicativos compostos, como SV9/OS4K.
+- **Digitais:** FT8, FT4, RTTY, SSTV e WSPR, sem precisar de outros programas. O FT8 e o FT4 também fazem QSOs com indicativos compostos, como SV9/OS4K, e leem e emitem as mensagens de concurso (RTTY Roundup, Field Day, EU VHF). O SSTV emite e regista o QSO no próprio painel.
 - **Log:** importa e exporta ADIF, envia para LoTW, QRZ, eQSL, Club Log e outros, e recebe as confirmações.
-- **Cluster e propagação:** spots DX, POTA, SOTA e WWFF no mapa, estado do Sol, bandas abertas e quem te ouve. Para a estação com quem estás a falar, a probabilidade de cada banda estar aberta e a melhor hora.
+- **Cluster e propagação:** spots DX, POTA, SOTA e WWFF no mapa, estado do Sol, bandas abertas e quem te ouve. Para a estação com quem estás a falar, a probabilidade de cada banda estar aberta e a melhor hora, acertada com as ionossondas ao vivo e com o que se ouve agora perto de ti.
 - **Concursos:** calendário sempre atualizado, número de série, duplicados, multiplicadores e Cabrillo.
 - **QSL e diplomas:** desenha o cartão, envia por email ou prepara para o bureau, e acompanha os diplomas.
+- **Usar a estação de fora:** pelo telemóvel, só pela rede de casa ou pela VPN: ver e mudar o rádio, ouvir, emitir e ligar ou desligar o rádio (opções desligadas de origem, com PIN).
+- **Línguas:** português, inglês, espanhol, francês, alemão e italiano.
 - **Quem manda é o operador:** o programa não emite nem muda de frequência sem ordem tua, e Esc para tudo.
 
 ### Em que se está a trabalhar
 
-- **Usar a estação de fora, pela VPN:** ouvir, emitir e ligar ou desligar o rádio pelo telemóvel, só pela rede de casa e pela VPN
-- **SSTV mais simples:** emitir e registar o QSO no próprio painel, sem janelas
-- **FT8 e FT4 em concursos:** RTTY Roundup, Field Day e EU VHF
+- **FT8 e FT4 em concursos:** a sequência automática do QSO de concurso
+- Confirmar o uso de fora pela VPN com testers, em telemóveis diferentes
 - Confirmar RTTY, SSTV e WSPR em rádios reais, com sinais verdadeiros
 - Melhorar o descodificador de CW com sinais fracos, desvanecimento e pileups
 - Testar mais modelos de rádio, com a ajuda de quem os tem
 - Testar o controlo de rotores: **procuro quem tenha rotor e queira experimentar**
-- Completar as versões em inglês e espanhol, e acrescentar mais línguas
+- Completar as traduções e acrescentar polaco, russo, ucraniano, japonês, coreano e chinês
 
 ### Próximos passos
 
@@ -58,6 +59,7 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 | ![RTTY](imagens/hamdecoder-rtty.jpg) **RTTY** | ![SSTV](imagens/hamdecoder-sstv.jpg) **SSTV** |
 | ![Cluster](imagens/hamdecoder-cluster.jpg) **Cluster** | ![Log](imagens/hamdecoder-log.jpg) **Log** |
 | ![Propagação](imagens/hamdecoder-propagacao.jpg) **Propagação** | ![Diplomas](imagens/hamdecoder-diplomas.jpg) **Diplomas** |
+| ![Usar de fora pela VPN](imagens/hamdecoder-vpn.jpg) **Usar de fora pela VPN** | <img src="imagens/hamdecoder-telemovel.jpg" alt="No telemóvel" width="240"><br>**No telemóvel** |
 
 ---
 
@@ -117,31 +119,32 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 **Your whole station in one Windows program, with no installation.** Instead of one program for the log, another for FT8 and another for the cluster, everything is in the same window.
 
-**Status:** in testing, version 3.47.
+**Status:** in testing, version 3.48.
 
 ### What it already does
 
 - **Radio control:** VFO, modes, filters, meters and memories. Made for Kenwood, Icom, Yaesu, Elecraft, QRP Labs and FlexRadio, although not every model has been tested on a real radio.
 - **Rotator control:** azimuthal map and point to the DX, with the GS-232, SPID, DCU-1, Prosistel and rotctld protocols. Not yet tested on real rotators.
-- **CW:** decodes, shows several stations on the band at once, and sends with macros.
+- **CW:** decodes, shows several stations on the band at once, and sends with macros. Better copy through fading and irregular keying.
 - **Phone:** spectrum and waterfall, a filter you adjust with the mouse, voice messages and noise reduction. Spectrum colours and sensitivity at hand in every mode.
-- **Digital:** FT8, FT4, RTTY, SSTV and WSPR, with no other programs needed. FT8 and FT4 also work compound callsigns such as SV9/OS4K.
+- **Digital:** FT8, FT4, RTTY, SSTV and WSPR, with no other programs needed. FT8 and FT4 also work compound callsigns such as SV9/OS4K, and read and send contest messages (RTTY Roundup, Field Day, EU VHF). SSTV sends and logs the QSO right in the panel.
 - **Log:** imports and exports ADIF, uploads to LoTW, QRZ, eQSL, Club Log and others, and downloads confirmations.
-- **Cluster and propagation:** DX, POTA, SOTA and WWFF spots on the map, solar conditions, open bands and who hears you. For the station you are working, the chance that each band is open and the best time.
+- **Cluster and propagation:** DX, POTA, SOTA and WWFF spots on the map, solar conditions, open bands and who hears you. For the station you are working, the chance that each band is open and the best time, corrected with live ionosondes and with what is being heard near you right now.
 - **Contests:** an always up-to-date calendar, serial numbers, dupes, multipliers and Cabrillo.
 - **QSL and awards:** design your card, send it by email or prepare it for the bureau, and track your awards.
+- **Use the station from away:** from a phone, only over the home network or the VPN: see and change the radio, listen, transmit and switch the radio on or off (options off by default, with a PIN).
+- **Languages:** Portuguese, English, Spanish, French, German and Italian.
 - **The operator is in charge:** the program never transmits or changes frequency unless you tell it to, and Esc stops everything.
 
 ### What is being worked on
 
-- **Using the station from away, over the VPN:** listen, transmit and switch the radio on or off from a phone, only over the home network and the VPN
-- **Simpler SSTV:** send and log the QSO right in the panel, with no extra windows
-- **FT8 and FT4 in contests:** RTTY Roundup, Field Day and EU VHF
+- **FT8 and FT4 in contests:** automatic sequencing of the contest QSO
+- Confirming use from away over the VPN with testers, on different phones
 - Confirming RTTY, SSTV and WSPR on real radios, with real signals
 - Improving the CW decoder with weak signals, fading and pileups
 - Testing more radio models, with help from people who own them
 - Testing rotator control: **I'm looking for people with a rotator who want to try it**
-- Completing the English and Spanish versions, and adding more languages
+- Completing the translations and adding Polish, Russian, Ukrainian, Japanese, Korean and Chinese
 
 ### Next steps
 
@@ -156,6 +159,7 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 | ![RTTY](imagens/hamdecoder-rtty.jpg) **RTTY** | ![SSTV](imagens/hamdecoder-sstv.jpg) **SSTV** |
 | ![Cluster](imagens/hamdecoder-cluster.jpg) **Cluster** | ![Log](imagens/hamdecoder-log.jpg) **Log** |
 | ![Propagation](imagens/hamdecoder-propagacao.jpg) **Propagation** | ![Awards](imagens/hamdecoder-diplomas.jpg) **Awards** |
+| ![Use from away over the VPN](imagens/hamdecoder-vpn.jpg) **Use from away over the VPN** | <img src="imagens/hamdecoder-telemovel.jpg" alt="On the phone" width="240"><br>**On the phone** |
 
 ---
 
