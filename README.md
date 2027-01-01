@@ -19,32 +19,34 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 **O rádio todo num só programa para Windows, sem instalação.** Em vez de um programa para o log, outro para o FT8 e outro para o cluster, está tudo na mesma janela.
 
-**Estado:** em testes, versão 3.46.
+**Estado:** em testes, versão 3.47.
 
 ### O que já faz
 
 - **Controla o rádio:** VFO, modos, filtros, medidores e memórias. Feito para Kenwood, Icom, Yaesu, Elecraft, QRP Labs e FlexRadio, embora nem todos os modelos tenham sido testados num rádio real.
 - **Controla o rotor:** mapa azimutal e apontar ao DX, com os protocolos GS-232, SPID, DCU-1, Prosistel e rotctld. Ainda por testar em rotores reais.
 - **CW:** descodifica, mostra as várias estações da banda ao mesmo tempo e emite com macros.
-- **Fonia:** espectro e cascata, filtro que se ajusta com o rato, mensagens de voz e redução de ruído.
-- **Digitais:** FT8, FT4, RTTY, SSTV e WSPR, sem precisar de outros programas.
+- **Fonia:** espectro e cascata, filtro que se ajusta com o rato, mensagens de voz e redução de ruído. Cores e sensibilidade do espectro à mão em todos os modos.
+- **Digitais:** FT8, FT4, RTTY, SSTV e WSPR, sem precisar de outros programas. O FT8 e o FT4 também fazem QSOs com indicativos compostos, como SV9/OS4K.
 - **Log:** importa e exporta ADIF, envia para LoTW, QRZ, eQSL, Club Log e outros, e recebe as confirmações.
-- **Cluster e propagação:** spots DX, POTA, SOTA e WWFF no mapa, estado do Sol, bandas abertas e quem te ouve.
+- **Cluster e propagação:** spots DX, POTA, SOTA e WWFF no mapa, estado do Sol, bandas abertas e quem te ouve. Para a estação com quem estás a falar, a probabilidade de cada banda estar aberta e a melhor hora.
 - **Concursos:** calendário sempre atualizado, número de série, duplicados, multiplicadores e Cabrillo.
 - **QSL e diplomas:** desenha o cartão, envia por email ou prepara para o bureau, e acompanha os diplomas.
 - **Quem manda é o operador:** o programa não emite nem muda de frequência sem ordem tua, e Esc para tudo.
 
 ### Em que se está a trabalhar
 
+- **Usar a estação de fora, pela VPN:** ouvir, emitir e ligar ou desligar o rádio pelo telemóvel, só pela rede de casa e pela VPN
+- **SSTV mais simples:** emitir e registar o QSO no próprio painel, sem janelas
+- **FT8 e FT4 em concursos:** RTTY Roundup, Field Day e EU VHF
 - Confirmar RTTY, SSTV e WSPR em rádios reais, com sinais verdadeiros
 - Melhorar o descodificador de CW com sinais fracos, desvanecimento e pileups
 - Testar mais modelos de rádio, com a ajuda de quem os tem
 - Testar o controlo de rotores: **procuro quem tenha rotor e queira experimentar**
-- Completar as versões em inglês e espanhol
+- Completar as versões em inglês e espanhol, e acrescentar mais línguas
 
 ### Próximos passos
 
-- Usar a estação à distância, pelo telemóvel ou por outro PC, com ligação segura
 - Enviar os contactos diretamente para o Portugal no Ar
 - Afinar o FT4 com gravações reais
 - Juntar mais modos digitais, como JS8, PSK31 e MSK144
@@ -55,6 +57,7 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 | ![CW](imagens/hamdecoder-cw.jpg) **CW** | ![Fonia](imagens/hamdecoder-fonia.jpg) **Fonia** |
 | ![RTTY](imagens/hamdecoder-rtty.jpg) **RTTY** | ![SSTV](imagens/hamdecoder-sstv.jpg) **SSTV** |
 | ![Cluster](imagens/hamdecoder-cluster.jpg) **Cluster** | ![Log](imagens/hamdecoder-log.jpg) **Log** |
+| ![Propagação](imagens/hamdecoder-propagacao.jpg) **Propagação** | ![Diplomas](imagens/hamdecoder-diplomas.jpg) **Diplomas** |
 
 ---
 
@@ -114,32 +117,34 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 **Your whole station in one Windows program, with no installation.** Instead of one program for the log, another for FT8 and another for the cluster, everything is in the same window.
 
-**Status:** in testing, version 3.46.
+**Status:** in testing, version 3.47.
 
 ### What it already does
 
 - **Radio control:** VFO, modes, filters, meters and memories. Made for Kenwood, Icom, Yaesu, Elecraft, QRP Labs and FlexRadio, although not every model has been tested on a real radio.
 - **Rotator control:** azimuthal map and point to the DX, with the GS-232, SPID, DCU-1, Prosistel and rotctld protocols. Not yet tested on real rotators.
 - **CW:** decodes, shows several stations on the band at once, and sends with macros.
-- **Phone:** spectrum and waterfall, a filter you adjust with the mouse, voice messages and noise reduction.
-- **Digital:** FT8, FT4, RTTY, SSTV and WSPR, with no other programs needed.
+- **Phone:** spectrum and waterfall, a filter you adjust with the mouse, voice messages and noise reduction. Spectrum colours and sensitivity at hand in every mode.
+- **Digital:** FT8, FT4, RTTY, SSTV and WSPR, with no other programs needed. FT8 and FT4 also work compound callsigns such as SV9/OS4K.
 - **Log:** imports and exports ADIF, uploads to LoTW, QRZ, eQSL, Club Log and others, and downloads confirmations.
-- **Cluster and propagation:** DX, POTA, SOTA and WWFF spots on the map, solar conditions, open bands and who hears you.
+- **Cluster and propagation:** DX, POTA, SOTA and WWFF spots on the map, solar conditions, open bands and who hears you. For the station you are working, the chance that each band is open and the best time.
 - **Contests:** an always up-to-date calendar, serial numbers, dupes, multipliers and Cabrillo.
 - **QSL and awards:** design your card, send it by email or prepare it for the bureau, and track your awards.
 - **The operator is in charge:** the program never transmits or changes frequency unless you tell it to, and Esc stops everything.
 
 ### What is being worked on
 
+- **Using the station from away, over the VPN:** listen, transmit and switch the radio on or off from a phone, only over the home network and the VPN
+- **Simpler SSTV:** send and log the QSO right in the panel, with no extra windows
+- **FT8 and FT4 in contests:** RTTY Roundup, Field Day and EU VHF
 - Confirming RTTY, SSTV and WSPR on real radios, with real signals
 - Improving the CW decoder with weak signals, fading and pileups
 - Testing more radio models, with help from people who own them
 - Testing rotator control: **I'm looking for people with a rotator who want to try it**
-- Completing the English and Spanish versions
+- Completing the English and Spanish versions, and adding more languages
 
 ### Next steps
 
-- Using the station remotely, from a phone or another PC, over a secure connection
 - Sending contacts straight to Portugal no Ar
 - Fine-tuning FT4 with real recordings
 - Adding more digital modes, such as JS8, PSK31 and MSK144
@@ -150,6 +155,7 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 | ![CW](imagens/hamdecoder-cw.jpg) **CW** | ![Phone](imagens/hamdecoder-fonia.jpg) **Phone** |
 | ![RTTY](imagens/hamdecoder-rtty.jpg) **RTTY** | ![SSTV](imagens/hamdecoder-sstv.jpg) **SSTV** |
 | ![Cluster](imagens/hamdecoder-cluster.jpg) **Cluster** | ![Log](imagens/hamdecoder-log.jpg) **Log** |
+| ![Propagation](imagens/hamdecoder-propagacao.jpg) **Propagation** | ![Awards](imagens/hamdecoder-diplomas.jpg) **Awards** |
 
 ---
 
