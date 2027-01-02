@@ -19,18 +19,18 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 **O rádio todo num só programa para Windows, sem instalação.** Em vez de um programa para o log, outro para o FT8 e outro para o cluster, está tudo na mesma janela.
 
-**Estado:** em testes, versão 3.49.
+**Estado:** em testes, versão 3.50.
 
 ### O que já faz
 
 - **Controla o rádio:** VFO, modos, filtros, medidores e memórias. Feito para Kenwood, Icom, Yaesu, Elecraft, QRP Labs e FlexRadio, embora nem todos os modelos tenham sido testados num rádio real.
 - **Controla o rotor:** mapa azimutal e apontar ao DX, com os protocolos GS-232, SPID, DCU-1, Prosistel e rotctld. Ainda por testar em rotores reais.
-- **CW:** descodifica, mostra as várias estações da banda ao mesmo tempo e emite com macros. Lê melhor com desvanecimento e manipulação irregular.
+- **CW:** descodifica, mostra as várias estações da banda ao mesmo tempo e emite com macros. Lê melhor com desvanecimento, manipulação irregular e em pileups (dois descodificadores por estação), e confirma os indicativos com o Super Check Partial.
 - **Fonia:** espectro e cascata, filtro que se ajusta com o rato, mensagens de voz e redução de ruído. Cores e sensibilidade do espectro à mão em todos os modos.
-- **Digitais:** FT8, FT4, RTTY, SSTV e WSPR, sem precisar de outros programas. O FT8 e o FT4 também fazem QSOs com indicativos compostos, como SV9/OS4K, e leem e emitem as mensagens de concurso (RTTY Roundup, Field Day, EU VHF). O SSTV emite e regista o QSO no próprio painel.
+- **Digitais:** FT8, FT4, RTTY, SSTV e WSPR, sem precisar de outros programas. O FT8 e o FT4 também fazem QSOs com indicativos compostos, como SV9/OS4K, e fazem os QSOs de concurso do princípio ao fim, com a sequência automática (RTTY Roundup, Field Day, EU VHF). O SSTV emite e regista o QSO no próprio painel.
 - **Log:** importa e exporta ADIF, envia para LoTW, QRZ, eQSL, Club Log e outros, e recebe as confirmações.
 - **Cluster e propagação:** spots DX, POTA, SOTA e WWFF no mapa, estado do Sol, bandas abertas e quem te ouve. Para a estação com quem estás a falar, a probabilidade de cada banda estar aberta e a melhor hora, acertada com as ionossondas ao vivo e com o que se ouve agora perto de ti.
-- **Concursos:** calendário sempre atualizado, número de série, duplicados, multiplicadores e Cabrillo.
+- **Concursos:** calendário sempre atualizado, número de série, Super Check Partial, duplicados, multiplicadores e Cabrillo.
 - **QSL e diplomas:** desenha o cartão, envia por email ou prepara para o bureau, e acompanha os diplomas.
 - **Usar a estação de fora:** pelo telemóvel, com qualquer VPN e sem abrir portas no router: ver e mudar o rádio, ouvir, emitir e ligar ou desligar o rádio (opções desligadas de origem, com PIN).
 - **Línguas:** português, inglês, espanhol, francês, alemão e italiano.
@@ -38,7 +38,6 @@ Olá, sou o Mano Santos, CT7AOS, radioamador em Portugal. Estou a criar dois pro
 
 ### Em que se está a trabalhar
 
-- **FT8 e FT4 em concursos:** a sequência automática do QSO de concurso
 - Confirmar o uso de fora pela VPN com testers, em telemóveis diferentes
 - Confirmar RTTY, SSTV e WSPR em rádios reais, com sinais verdadeiros
 - Melhorar o descodificador de CW com sinais fracos, desvanecimento e pileups
@@ -119,18 +118,18 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 **Your whole station in one Windows program, with no installation.** Instead of one program for the log, another for FT8 and another for the cluster, everything is in the same window.
 
-**Status:** in testing, version 3.49.
+**Status:** in testing, version 3.50.
 
 ### What it already does
 
 - **Radio control:** VFO, modes, filters, meters and memories. Made for Kenwood, Icom, Yaesu, Elecraft, QRP Labs and FlexRadio, although not every model has been tested on a real radio.
 - **Rotator control:** azimuthal map and point to the DX, with the GS-232, SPID, DCU-1, Prosistel and rotctld protocols. Not yet tested on real rotators.
-- **CW:** decodes, shows several stations on the band at once, and sends with macros. Better copy through fading and irregular keying.
+- **CW:** decodes, shows several stations on the band at once, and sends with macros. Better copy through fading, irregular keying and in pileups (two decoders per station), and checks callsigns against Super Check Partial.
 - **Phone:** spectrum and waterfall, a filter you adjust with the mouse, voice messages and noise reduction. Spectrum colours and sensitivity at hand in every mode.
-- **Digital:** FT8, FT4, RTTY, SSTV and WSPR, with no other programs needed. FT8 and FT4 also work compound callsigns such as SV9/OS4K, and read and send contest messages (RTTY Roundup, Field Day, EU VHF). SSTV sends and logs the QSO right in the panel.
+- **Digital:** FT8, FT4, RTTY, SSTV and WSPR, with no other programs needed. FT8 and FT4 also work compound callsigns such as SV9/OS4K, and run contest QSOs from start to finish with automatic sequencing (RTTY Roundup, Field Day, EU VHF). SSTV sends and logs the QSO right in the panel.
 - **Log:** imports and exports ADIF, uploads to LoTW, QRZ, eQSL, Club Log and others, and downloads confirmations.
 - **Cluster and propagation:** DX, POTA, SOTA and WWFF spots on the map, solar conditions, open bands and who hears you. For the station you are working, the chance that each band is open and the best time, corrected with live ionosondes and with what is being heard near you right now.
-- **Contests:** an always up-to-date calendar, serial numbers, dupes, multipliers and Cabrillo.
+- **Contests:** an always up-to-date calendar, serial numbers, Super Check Partial, dupes, multipliers and Cabrillo.
 - **QSL and awards:** design your card, send it by email or prepare it for the bureau, and track your awards.
 - **Use the station from away:** from a phone, with any VPN and without opening ports on the router: see and change the radio, listen, transmit and switch the radio on or off (options off by default, with a PIN).
 - **Languages:** Portuguese, English, Spanish, French, German and Italian.
@@ -138,7 +137,6 @@ Hi, I'm Mano Santos, CT7AOS, a radio amateur in Portugal. I'm building two proje
 
 ### What is being worked on
 
-- **FT8 and FT4 in contests:** automatic sequencing of the contest QSO
 - Confirming use from away over the VPN with testers, on different phones
 - Confirming RTTY, SSTV and WSPR on real radios, with real signals
 - Improving the CW decoder with weak signals, fading and pileups
